@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ironbird99.github.io/kkoma-nadri/sitemap.xml
